@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e6f2f0;
+  color: #333;
+}
+
+header {
+  background: #2e8b57;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  padding: 40px;
+}
+
+.media-block {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.media-block h2 {
+  color: #2e8b57;
+  margin-bottom: 15px;
+}
+
+.media-block p {
+  margin-top: 10px;
+  font-size: 1em;
+}
+
+footer {
+  background: #862e8b;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
